@@ -1,0 +1,1 @@
+ALTER TABLE public.checklist_runs ALTER COLUMN deal_id DROP NOT NULL;

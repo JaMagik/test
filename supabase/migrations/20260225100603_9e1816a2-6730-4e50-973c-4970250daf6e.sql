@@ -1,0 +1,1 @@
+ALTER TABLE public.deals ADD COLUMN IF NOT EXISTS new_offer_in_progress boolean NOT NULL DEFAULT false;
